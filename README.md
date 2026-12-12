@@ -128,7 +128,7 @@ By default, training uses saved hyperparameters. The `--trials` option starts a 
 | [models/](src/fraud/models/) | Training and prediction code for each model family |
 | [ensemble/](src/fraud/ensemble/) | Prediction alignment by transaction ID, weight selection, and blending |
 | [configs/](configs/) | 21 model presets and 2 ensemble configurations |
-| [reports/](reports/) and [PLAN.md](PLAN.md) | Historical scores, experiment sources, and differences between versions |
+| [reports/](reports/) | Historical scores and experiment sources |
 | [tests/](tests/) | Tests on synthetic data and SHA-256 checks for the original notebooks |
 
 ## Outputs and validation
@@ -141,7 +141,7 @@ Every training run saves `config.json`, `metrics.json`, `folds.csv`, `test.csv`,
 
 ### Reproducibility limits
 
-- The standalone XGBoost Optuna notebook reports an OOF ROC-AUC of 0.950158. The XGBoost predictions used in the original ensemble scored 0.950161. The repository lacks the four original XGBoost and CatBoost prediction files. You can regenerate predictions or supply the original files using the [documented formats](PLAN.md).
+- The standalone XGBoost Optuna notebook reports an OOF ROC-AUC of 0.950158. The XGBoost predictions used in the original ensemble scored 0.950161. The repository lacks the four original XGBoost and CatBoost prediction files. You can regenerate predictions or supply the original files using the [original file formats](src/fraud/ensemble/__init__.py).
 - The original CatBoost TE and XGBoost TE runs used GPUs. Hardware, library versions, and the handling of tied scores can affect results.
 - Ensemble validation reuses existing OOF predictions. Its scores may still reflect decisions made when tuning the base models.
 
