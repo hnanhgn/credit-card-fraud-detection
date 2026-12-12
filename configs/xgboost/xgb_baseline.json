@@ -1,0 +1,12 @@
+{
+  "family": "xgboost",
+  "features": "onehot",
+  "groups": [],
+  "validation": "holdout",
+  "rounds": 1000,
+  "params": {
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "scale_pos_weight": 1
+  }
+}

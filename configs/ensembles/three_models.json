@@ -1,0 +1,10 @@
+{
+  "models": [
+    "xgb_opt",
+    "lgb_v2",
+    "cat_te"
+  ],
+  "tie_tol": 0.00003,
+  "hill_steps": 40,
+  "nm_maxiter": 250
+}

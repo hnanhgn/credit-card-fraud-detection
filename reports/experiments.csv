@@ -1,0 +1,24 @@
+family,experiment,validation,auc,notebook
+catboost,cat_default,cv,0.9446,catboost default.ipynb
+catboost,cat_opt,cv,0.9463,catboost optuna.ipynb
+catboost,cat_freq,cv,0.9470,catboost frequence encode.ipynb
+catboost,cat_te,cv,0.9501,catboost te.ipynb
+lightgbm,lgb_raw,holdout_reference,0.945060,lgbm_fe.ipynb
+lightgbm,lgb_fe,holdout,0.944969,lgbm_fe.ipynb
+lightgbm,lgb_time,holdout,0.945472,lgbm_fe_v2.ipynb
+lightgbm,lgb_time_cvv,holdout,0.944942,lgbm_fe_v2.ipynb
+lightgbm,lgb_time_opt,holdout,0.946055,lgbm_optuna_oldfe.ipynb
+lightgbm,lgb_te,cv,0.95013415,lgbm_te_5fold.ipynb
+lightgbm,lgb_v2,cv,0.95047583,lgbm_te_optuna.ipynb
+lightgbm,lightgbm_20_80,blend_fit,0.95049881,lgbm_te_optuna.ipynb
+xgboost,xgb_baseline,holdout,0.944963,xg-baseline.ipynb
+xgboost,xgb_auth,holdout,0.944799,xg-baseline-fe.ipynb
+xgboost,xgb_amount,holdout,0.944477,xg-baseline-fe.ipynb
+xgboost,xgb_risk,holdout,0.944897,xg-baseline-fe.ipynb
+xgboost,xgb_raw,cv,0.947559,te-xgboost-optuna (1).ipynb
+xgboost,xgb_parts,cv,0.949610,te-xgboost-optuna (1).ipynb
+xgboost,xgb_exact,cv,0.950121,te-xgboost-optuna (1).ipynb
+xgboost,xgb_opt,cv,0.950158,te-xgboost-optuna (1).ipynb
+ensemble,equal_rank,cv,0.950727,ensemble.ipynb
+ensemble,hill_logit,blend_fit,0.950742,ensemble.ipynb
+ensemble,nm_logit,blend_fit,0.950726,ensemble.ipynb

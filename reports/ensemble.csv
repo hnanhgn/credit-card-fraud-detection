@@ -1,0 +1,9 @@
+method,mean_fold_auc,delta,folds_better
+hill_logit,0.950805,0.000237,5
+hill_rank,0.950799,0.000232,5
+lr_logit,0.950784,0.000216,5
+equal_rank,0.950781,0.000213,5
+nm_rank,0.950781,0.000213,5
+lr_rank,0.950781,0.000213,5
+nm_logit,0.950781,0.000213,5
+equal_logit,0.950781,0.000213,5

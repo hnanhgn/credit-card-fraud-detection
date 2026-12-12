@@ -1,0 +1,41 @@
+# Inputs and generated files
+/playground-series-s6e11/
+/data/
+/outputs/
+/dist/
+/build/
+/catboost_info/
+*.csv
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.joblib
+*.cbm
+*.zip
+*.log
+!reports/experiments.csv
+!reports/ensemble.csv
+
+# Python and Jupyter
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+.mypy_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+.kaggle/
+kaggle.json
+*.pem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

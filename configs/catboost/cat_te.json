@@ -1,0 +1,15 @@
+{
+  "family": "catboost",
+  "features": "exact",
+  "validation": "cv",
+  "rounds": 6075,
+  "params": {
+    "learning_rate": 0.023061372736905755,
+    "depth": 2,
+    "l2_leaf_reg": 14.921497201068966,
+    "random_strength": 0.13682845383109843,
+    "bagging_temperature": 0.017886147238930897,
+    "border_count": 128,
+    "max_ctr_complexity": 2
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "family": "lightgbm",
+  "features": "digits",
+  "validation": "cv",
+  "rounds": 5000,
+  "params": {
+    "learning_rate": 0.03862012495024869,
+    "max_depth": 2,
+    "num_leaves": 3,
+    "min_child_samples": 166,
+    "subsample": 0.8728210981300466,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.5556135685666078,
+    "reg_alpha": 0.0005351158244252453,
+    "reg_lambda": 1.549568799171005,
+    "min_split_gain": 0.14451393292004236
+  }
+}

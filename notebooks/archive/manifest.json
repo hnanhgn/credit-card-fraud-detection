@@ -1,0 +1,58 @@
+[
+    {
+        "path":  "catboost/catboost default.ipynb",
+        "sha256":  "658e6625cbc3b724ed06fe43feb04d3723e0c81c12d4efef7e8358d81232bedc"
+    },
+    {
+        "path":  "catboost/catboost frequence encode.ipynb",
+        "sha256":  "6170289d00f5289f2949b6b7899b72a1c4aa847d45e0d6f61c9d1c9ea75a1e32"
+    },
+    {
+        "path":  "catboost/catboost optuna.ipynb",
+        "sha256":  "edb092fd609a723496ed8e8b0d06442c2012338bf84dc7394c3779ad698f9907"
+    },
+    {
+        "path":  "catboost/catboost te.ipynb",
+        "sha256":  "ad0e22cd4a4e67abf194bc2dc263a471f7861084d18771756f5b7be4a56f64ef"
+    },
+    {
+        "path":  "lightgbm/lgbm_fe.ipynb",
+        "sha256":  "1f4d947136ee2c496ae903b63e661284bb32ab6160d2ed1ffa5e6367181de77f"
+    },
+    {
+        "path":  "lightgbm/lgbm_fe_v2.ipynb",
+        "sha256":  "d8393ec62637eed8eb9d15527725936ecaca2588e4ec495d1c9078d38664887a"
+    },
+    {
+        "path":  "lightgbm/lgbm_optuna_oldfe.ipynb",
+        "sha256":  "40f2d6ae96a6ad85cb8c868e9792effc7826fe161c110b8486aa7e62eee5b9b6"
+    },
+    {
+        "path":  "lightgbm/lgbm_te_5fold.ipynb",
+        "sha256":  "3489b21bd2a4810ed7422defbcfdd1825eb1e8a58b9de1b047d99dbd01b8ba46"
+    },
+    {
+        "path":  "lightgbm/lgbm_te_optuna.ipynb",
+        "sha256":  "e4dcf9eb525ad95d8cfa310502e3adcd45e098cb225d9dc301aa171ee5a61acb"
+    },
+    {
+        "path":  "xgboost/te-xgboost (2).ipynb",
+        "sha256":  "765f475f21709492aa676b85e4ce578b60bb1f1577644077f41d27801038ee74"
+    },
+    {
+        "path":  "xgboost/te-xgboost-optuna (1).ipynb",
+        "sha256":  "0d6580360717dc44c03d4cef41ca2dfb0eb18bdd169c23cea2ff41b41b687641"
+    },
+    {
+        "path":  "xgboost/xg-baseline-fe.ipynb",
+        "sha256":  "b365d8368cc6d31d8095e8e22ff09209b451031f82768b8dca74b138f9bc8068"
+    },
+    {
+        "path":  "xgboost/xg-baseline.ipynb",
+        "sha256":  "082ee72c54c4a10ba217ccb8f2ed866fb3bd1d8ce21f9022937c6f88a3ec79a3"
+    },
+    {
+        "path":  "ensemble/ensemble.ipynb",
+        "sha256":  "f8df89060fa341f44439e46f190d31d62ddb8b8d87fdd16be41f5f6c755e9edc"
+    }
+]

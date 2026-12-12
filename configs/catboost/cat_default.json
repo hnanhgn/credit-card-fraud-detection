@@ -1,0 +1,7 @@
+{
+  "family": "catboost",
+  "features": "raw",
+  "validation": "cv",
+  "rounds": 1000,
+  "params": {}
+}

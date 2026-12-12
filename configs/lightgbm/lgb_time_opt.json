@@ -1,0 +1,21 @@
+{
+  "family": "lightgbm",
+  "features": "manual",
+  "groups": [
+    "time"
+  ],
+  "validation": "holdout",
+  "rounds": 5000,
+  "params": {
+    "learning_rate": 0.01629103445052948,
+    "max_depth": 4,
+    "num_leaves": 8,
+    "min_child_samples": 310,
+    "subsample": 0.8728210981300466,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.7072801980011173,
+    "reg_alpha": 0.0005351158244252453,
+    "reg_lambda": 1.549568799171005,
+    "min_split_gain": 0.21748043300842995
+  }
+}
